@@ -1,7 +1,7 @@
 {
     "files": {
         "index.js": "c6a590a9523369bcb43dc64cdee43d25d754bebdbf98ac14fd2b82c2f9f06b1e",
-        "module.json": "cde80521430ba38b2c34b2ae7a7e8eae1c9fa694302c5927be4c74f8765cea0a"
+        "module.json": "1a787a35cb5090b1e471d29c254066c4b6a7d12e3f2d53c44f18e552cdb7bcbd"
     },
     "defs": {
         "C_RESET_ALL_DUNGEON": 1,
